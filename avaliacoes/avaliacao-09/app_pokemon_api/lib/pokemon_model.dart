@@ -13,7 +13,6 @@ class Pokemon {
     final String nomeBruto = json['name'] ?? 'desconhecido';
     final String urlDetalhes = json['url'] ?? '';
 
-    // Extrai o ID da URL (ex: "https://pokeapi.co/api/v2/pokemon/25/" -> "25")
     final partes = urlDetalhes.split('/').where((p) => p.isNotEmpty).toList();
     final id = partes.isNotEmpty ? partes.last : '1';
 
