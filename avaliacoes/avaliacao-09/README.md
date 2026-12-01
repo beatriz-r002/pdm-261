@@ -12,8 +12,8 @@ Aplicação desenvolvida em **Flutter/Dart** que consome a **PokéAPI** via requ
 
 | Tela Inicial | Busca em Tempo Real |
 | :---: | :---: |
-| ![Tela Inicial](img/Tela%20Inicial.png) | ![Busca](img/Pesquisa.png) |
+| ![Tela Inicial](app_pokemon_api/img/Tela%20Inicial.png) | ![Busca](app_pokemon_api/img/Pesquisa.png) |
 
 | Detalhes do Pokémon | Tratamento de Erro (Offline) |
 | :---: | :---: |
-| ![Detalhes](img/Detalhes.png) | ![Erro Offline](img/Erro.png) |
+| ![Detalhes](app_pokemon_api/img/Detalhes.png) | ![Erro Offline](app_pokemon_api/img/Erro.png) |
